@@ -3332,7 +3332,7 @@ Copyright (c) 2014 Daniel Eden
   z-index: 9000;
 }
 .ct-navbarMobile.ct-navbarMobile--inverse {
-  background-image: url("../../images/menu-pattern.jpg");
+  background-image: url("../../images/menu-pattern.webp");
   color: #ffffff;
 }
 .ct-navbarMobile .navbar-brand {
@@ -5796,16 +5796,16 @@ img {
   background: url("../images/bg_pattern_08.jpg") repeat;
 }
 .ptn9 {
-  background: url("../images/bg_pattern_09.jpg") repeat;
+  background: url("../images/bg_pattern_09.webp") repeat;
 }
 .ptn10 {
-  background: url("../images/bg_pattern_10.jpg") repeat;
+  background: url("../images/bg_pattern_10.webp") repeat;
 }
 .ptn11 {
-  background: url("../images/bg_pattern_11.jpg") repeat;
+  background: url("../images/bg_pattern_11.webp") repeat;
 }
 .ptn12 {
-  background: url("../images/bg_pattern_12.jpg") repeat;
+  background: url("../images/bg_pattern_12.webp") repeat;
 }
 .ptn13 {
   background: url("../images/main-pattern.png") repeat;
@@ -5842,16 +5842,16 @@ img {
     background: url("../images/bg_pattern_08.jpg") repeat;
   }
   .ptn9 .ct-pageWrapper {
-    background: url("../images/bg_pattern_09.jpg") repeat;
+    background: url("../images/bg_pattern_09.webp") repeat;
   }
   .ptn10 .ct-pageWrapper {
-    background: url("../images/bg_pattern_10.jpg") repeat;
+    background: url("../images/bg_pattern_10.webp") repeat;
   }
   .ptn11 .ct-pageWrapper {
-    background: url("../images/bg_pattern_11.jpg") repeat;
+    background: url("../images/bg_pattern_11.webp") repeat;
   }
   .ptn12 .ct-pageWrapper {
-    background: url("../images/bg_pattern_12.jpg") repeat;
+    background: url("../images/bg_pattern_12.webp") repeat;
   }
   .ptn13 .ct-pageWrapper {
     background: url("../images/main-pattern.png") repeat;

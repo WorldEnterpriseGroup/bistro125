@@ -1,8 +1,27 @@
-@import "../js/jQueryShopLocator/src/style/css/pluginStyle.css";
-@import url(https://fonts.googleapis.com/css?family=Gravitas+One|Fjalla+One|Raleway);
-@import "../plugins/owl/owl.carousel.css";
-@import "../plugins/owl/owl.theme.css";
-@import "../plugins/owl/owl.transitions.css";
+@font-face {
+  font-family: 'Fjalla One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/google/fjallaone-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Gravitas One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/google/gravitasone-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Raleway';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/google/raleway-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 /*------------------------------------------------------------------
 Project:	Charlotte HTML Templare
 Version:	1.0
@@ -3332,7 +3351,7 @@ Copyright (c) 2014 Daniel Eden
   z-index: 9000;
 }
 .ct-navbarMobile.ct-navbarMobile--inverse {
-  background-image: url("../images/menu-pattern.jpg");
+  background-image: url("../images/menu-pattern.webp");
   color: #ffffff;
 }
 .ct-navbarMobile .navbar-brand {
@@ -3466,6 +3485,7 @@ ul.ct-defaultColorList li {
  * -------------------------- */
 @font-face {
   font-family: 'FontAwesome';
+  font-display: swap;
   src: url('../fonts/fontawesome/fonts/fontawesome-webfont.eot?v=4.2.0');
   src: url('../fonts/fontawesome/fonts/fontawesome-webfont.eot?#iefix&v=4.2.0') format('embedded-opentype'), url('../fonts/fontawesome/fonts/fontawesome-webfont.woff?v=4.2.0') format('woff'), url('../fonts/fontawesome/fonts/fontawesome-webfont.ttf?v=4.2.0') format('truetype'), url('../fonts/fontawesome/fonts/fontawesome-webfont.svg?v=4.2.0#fontawesomeregular') format('svg');
   font-weight: normal;
@@ -5796,16 +5816,16 @@ img {
   background: url("../images/bg_pattern_08.jpg") repeat;
 }
 .ptn9 {
-  background: url("../images/bg_pattern_09.jpg") repeat;
+  background: url("../images/bg_pattern_09.webp") repeat;
 }
 .ptn10 {
-  background: url("../images/bg_pattern_10.jpg") repeat;
+  background: url("../images/bg_pattern_10.webp") repeat;
 }
 .ptn11 {
-  background: url("../images/bg_pattern_11.jpg") repeat;
+  background: url("../images/bg_pattern_11.webp") repeat;
 }
 .ptn12 {
-  background: url("../images/bg_pattern_12.jpg") repeat;
+  background: url("../images/bg_pattern_12.webp") repeat;
 }
 .ptn13 {
   background: url("../images/main-pattern.png") repeat;
@@ -5842,16 +5862,16 @@ img {
     background: url("../images/bg_pattern_08.jpg") repeat;
   }
   .ptn9 .ct-pageWrapper {
-    background: url("../images/bg_pattern_09.jpg") repeat;
+    background: url("../images/bg_pattern_09.webp") repeat;
   }
   .ptn10 .ct-pageWrapper {
-    background: url("../images/bg_pattern_10.jpg") repeat;
+    background: url("../images/bg_pattern_10.webp") repeat;
   }
   .ptn11 .ct-pageWrapper {
-    background: url("../images/bg_pattern_11.jpg") repeat;
+    background: url("../images/bg_pattern_11.webp") repeat;
   }
   .ptn12 .ct-pageWrapper {
-    background: url("../images/bg_pattern_12.jpg") repeat;
+    background: url("../images/bg_pattern_12.webp") repeat;
   }
   .ptn13 .ct-pageWrapper {
     background: url("../images/main-pattern.png") repeat;
@@ -7276,4 +7296,12 @@ ul.tweet_list li:before {
   left: 50%;
   bottom: 44px;
   margin-left: -40px;
+}
+
+/* Images carry width/height attributes so the layout is known before they load; keep their CSS height automatic. */
+.ct-imageBox > a > img,
+.ct-imageBox > img,
+.ct-gallerySlider-image img,
+.ct-frame-image img {
+  height: auto;
 }
