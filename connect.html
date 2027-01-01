@@ -30,7 +30,6 @@
     <![endif]-->
 
     <script src="assets/js/modernizr.custom.js"></script>
-	<script src='https://www.google.com/recaptcha/api.js?render=6LcHIYcUAAAAAPnqH0iBwnDeFma0mWAMJKJHAoEO'></script>
 
 </head>
 <body class="cssAnimate ptn13 ct--pageVariation ct-navbarMobile--sticky">
@@ -108,10 +107,16 @@
         </button>
     </div>
 
-    <section class="ct-sidebar ct-js-sidebar">
-
-        <div class="ct-googleMap ct-js-googleMap"></div>
-
+    <section class="ct-sidebar ct-js-sidebar ct-js-background ct-u-displayTable ct-u-hideAnimateBg" data-bg="assets/images/content/full3-about.webp">
+        <div class="ct-sidebar-inner">
+            <div class="item">
+                <hr class="hr-custom ct-js-background animated" data-fx="fadeInDown" data-bg="assets/images/hr2.png" data-bgrepeat="no-repeat">
+                <h2 class="ct-u-font2 text-uppercase animated " data-fx="flipInY">connect</h2>
+                <p class="animated" data-fx="fadeIn">125 Frederick ST<br>Marietta, OH 45750</p>
+                <p class="animated" data-fx="fadeIn"><a class="btn btn-lg btn-button--dark" href="https://www.google.com/maps/search/?api=1&amp;query=125+Frederick+ST%2C+Marietta%2C+OH+45750" target="_blank" rel="noopener">View on map</a></p>
+                <hr class="hr-custom ct-js-background ct-u-paddingTop15 animated ct-u-paddingTop40" data-fx="fadeInDown" data-bg="assets/images/hr2.png" data-bgrepeat="no-repeat">
+            </div>
+        </div>
     </section>
 
     <section class="ct-content text-center ct-u-OverflowHidden">
@@ -181,51 +186,17 @@
             </div>
             <h3 class="ct-u-font1 text-uppercase text-center">drop us a line</h3>
             <hr class="hr-custom ct-js-background" data-bg="assets/images/hr2.png" data-bgrepeat="no-repeat">
-            <form role="form" id="contactform" action="https://door.taolearning.org/api/form" method="post" class="contactForm validateIt ct-u-paddingTop10" data-email-subject="Contact Form" data-show-errors="true">
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="form-group">
-                            <input id="contact_name" placeholder="Your name"  type="text" name="name" class="form-control input-lg">
-                        </div>
+            <div class="row ct-u-paddingTop10">
+                <div class="col-xs-12">
+                    <div class="form-group">
+                        <a class="btn btn-lg btn-block btn-button--dark" href="tel:+12077219500">Call 207-721-9500</a>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="form-group">
-                            <input id="contact_email" placeholder="Email address"  type="email" name="email" class="form-control input-lg">
-                        </div>
+                <div class="col-xs-12">
+                    <div class="form-group">
+                        <a class="btn btn-lg btn-block btn-button--dark" href="mailto:info@bistro125.com">info@bistro125.com</a>
                     </div>
                 </div>
-                <div class="row">
-                    <div class="col-xs-12">
-                        <div class="form-group">
-                            <textarea id="contact_message" placeholder="Message" class="form-control input-lg" rows="8" name="message" ></textarea>
-                        </div>
-                    </div>
-                </div>
-                <input type="text" name="_gotcha" style="display:none" />
-                <input type="hidden" name="website" value="https://bistro125.com/" />
-                <input type="hidden" name="pageName" value="connect" />
-                <input type="hidden" name="test" value="off">
-                <input type="hidden" name="owner" value="1fbe138f-30f2-e911-a972-000d3a34e213">
-                <input type="hidden" name="token" value="">
-                <input type="hidden" name="formType" value="inquiry">     
-                <div class="row">
-                    <div class="col-xs-12">
-                        <div class="form-group">
-                            <button type="submit" class="btn btn-lg btn-block btn-button--dark" value="send message">send message</button>
-                        </div>
-                    </div>
-                </div>
-            </form>
-
-            <div class="successMessage alert alert-success" style="display: none">
-                <button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
-                Thank You!
-            </div>
-            <div class="errorMessage alert alert-danger" style="display: none">
-                <button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
-                Ups! An error occured. Please try again later.
             </div>
 
         </section>
@@ -245,15 +216,8 @@
 <script src="assets/js/select2/select2.js"></script>
 <script src="assets/js/retina.js"></script>
 <script src="assets/js/main.js"></script>
-<script id="googleMap" type="text/javascript" src="https://maps.googleapis.com/maps/api/js?libraries=places,geometry"></script>
-<script src="assets/js/jQueryShopLocator/src/shop-locator.js"></script>
-<script src="assets/js/jQueryShopLocator/init.js"></script>
 <!--<script src="assets/js/gmaps/gmap3.min.js"></script>-->
 <!--<script src="assets/js/gmaps/init.js"></script>-->
-<!-- <script src="assets/form/js/contact-form.js"></script> -->
-<script src="assets/js/sweetalert2/dist/sweetalert2.all.min.js"></script>
-<script src="assets/js/validate.min.js"></script>
-<script src='assets/js/custom.contact.validate.js'></script>
 <script src="assets/twitter/js/jquery.tweet.js"></script>
 
 
